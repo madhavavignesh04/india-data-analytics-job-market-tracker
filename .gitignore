@@ -1,0 +1,19 @@
+
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignore data files by default
+data/*
+
+# Allow only deployment CSV files
+!data/jobs.csv
+!data/job_skills.csv
+
+# Ignore backup files
+app.py.save
+app_backup.py
+src/change_password.py
