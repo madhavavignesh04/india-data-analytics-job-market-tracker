@@ -6,6 +6,28 @@ Live Dashboard: https://india-data-analytics-job-market-tracker.streamlit.app/
 
 GitHub Repository: https://github.com/madhavavignesh04/india-data-analytics-job-market-tracker
 
+Dashboard Preview
+
+1. Market Overview
+
+   ![Market Overview](screenshots/01-overview.png)
+
+2. Skills Intelligence
+   
+   ![Market Overview](screenshots/01-overview.png)
+
+3. Job Explorer
+ 
+   ![Job Explorer](screenshots/03-job-explorer.png)
+
+4. Compare & Insights
+
+   ![Job Explorer](screenshots/03-job-explorer.png)
+
+5. Role vs Skill Heatmap
+
+   ![Role vs Skill Heatmap](screenshots/05-role-skill-heatmap.png)
+
 Project Overview
 
 The India Data & Analytics Job Market Tracker helps users explore hiring demand, identify in-demand technical skills, compare job opportunities across cities, and understand analytics industry trends.
@@ -97,19 +119,19 @@ india-data-analytics-job-market-tracker/
 
 Run Locally
 
-Clone the repository:
+1. Clone the repository
 
 git clone https://github.com/madhavavignesh04/india-data-analytics-job-market-tracker.git
 
-Navigate to the project folder:
+2. Navigate to the project folder
 
 cd india-data-analytics-job-market-tracker
 
-Install dependencies:
+3. Install dependencies
 
 pip install -r requirements.txt
 
-Run the dashboard:
+4. Run the dashboard
 
 streamlit run app.py
 
@@ -128,14 +150,10 @@ Job market data is sourced using the Adzuna API.
 
 This project is an independent educational and portfolio project.
 
-## Author
+Author
 
-**Madhava Vignesh S**
+Madhava Vignesh S
 
 BE Computer Science and Engineering Graduate
 
-GitHub: https://github.com/madhavavignesh04
-
-⸻
-
-Built with Python, SQL, PostgreSQL, Streamlit and Plotly.
+GitHub Profile: github.com/madhavavignesh04
