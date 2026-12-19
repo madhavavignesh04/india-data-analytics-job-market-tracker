@@ -9,24 +9,15 @@ GitHub Repository: https://github.com/madhavavignesh04/india-data-analytics-job-
 Dashboard Preview
 
 1. Market Overview
-
-   ![Market Overview](screenshots/01-overview.png)
-
+   ![Market Overview](01-overview.png)
 2. Skills Intelligence
-   
-   ![Market Overview](screenshots/01-overview.png)
-
+   ![Skills Intelligence](02-skills-intelligence.png)
 3. Job Explorer
- 
-   ![Job Explorer](screenshots/03-job-explorer.png)
-
+   ![Job Explorer](03-job-explorer.png)
 4. Compare & Insights
-
-   ![Job Explorer](screenshots/03-job-explorer.png)
-
+   ![Compare & Insights](04-compare-insights.png) 
 5. Role vs Skill Heatmap
-
-   ![Role vs Skill Heatmap](screenshots/05-role-skill-heatmap.png)
+   ![Role vs Skill Heatmap](05-role-skill-heatmap.png)
 
 Project Overview
 
